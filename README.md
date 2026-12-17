@@ -6,7 +6,7 @@
 
 ### Meet da Programma!
 
-I'm a developer who enjoys building and creating things, experimenting with different technologies and languages, and occasionally taking commissions (Open btw).
+I'm a developer who enjoys building and creating things, experimenting with different technologies and languages, and occasionally taking commissions (check my discord server for status!).
 
 I mainly get recognized as a [![Roblox Developer](https://img.shields.io/badge/ROBLOX_DEV-BB8735?style=for-the-badge&logo=roblox&logoColor=white)](https://www.roblox.com/users/3637569571/profile)
 
@@ -21,7 +21,6 @@ I mainly get recognized as a [![Roblox Developer](https://img.shields.io/badge/R
 
 ## About Me
 
-- Currently developing random projects and experimenting with code.
 - Interested in game development, scripting, and software development.
 - Open to commissions and collaboration.
 - Always learning something new.
@@ -70,16 +69,16 @@ and many more!
 
 ## Get in Touch
 
-Interested in commissioning a project, collaborating, or just talking about programming?
+Interested in commissioning a project, collaborating, or just talking about programming? Visit my webpage too!
 
 <div align="center">
 
+[![Website](https://img.shields.io/badge/Website-Visit_Me!-D9A441?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mintyyworks.xyz/)
 [![Discord](https://img.shields.io/badge/Discord-Join_Community!-D9A441?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/svN3cPAqYb)
 [![Email](https://img.shields.io/badge/Email-Contact_Me!-BB8735?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mintyycreations@gmail.com)
 [![Roblox](https://img.shields.io/badge/Roblox-Follow_Me!-D9A441?style=for-the-badge&logo=roblox&logoColor=white)](https://www.roblox.com/users/3637569571/profile)
 
 </div>
-
 ---
 
 <div align="center">
