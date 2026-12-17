@@ -13,7 +13,7 @@ I mainly get recognized as a [![Roblox Developer](https://img.shields.io/badge/R
 [![Commissions](https://img.shields.io/badge/Commissions-OPEN-D9A441?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/MintyWorks)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-BB8735?style=for-the-badge&logo=github&logoColor=white)](https://discord.gg/svN3cPAqYb)
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1000&color=D9A441&center=true&vCenter=true&width=435&lines=Plugins;Mods;Scripts;Random+Programs;Custom+Projects;Commissions+Open!" alt="Typing SVG" />
+<!-- <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1000&color=D9A441&center=true&vCenter=true&width=435&lines=Plugins;Mods;Scripts;Random+Programs;Custom+Projects;Commissions+Open!" alt="Typing SVG" /> -->
 
 </div>
 
